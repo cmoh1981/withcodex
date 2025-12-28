@@ -1,0 +1,7 @@
+docking_yars2/
+  scripts/
+    prepare_receptor_and_box.py
+    prepare_ligand_sb219383.py
+    run_vina_and_parse.py
+  run_all.sh
+  requirements.txt
